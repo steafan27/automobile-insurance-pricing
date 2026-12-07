@@ -1,0 +1,17 @@
+name: pnc-pricing
+channels:
+  - defaults
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+dependencies:
+  - statsmodels
+  - scipy
+  - pandas
+  - scikit-learn
+  - ipykernel
+  - matplotlib
+  - python=3.11
+  - seaborn
+  - jupyterlab
+  - numpy
+prefix: /opt/anaconda3/envs/pnc-pricing
